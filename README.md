@@ -1,52 +1,99 @@
-# Welcome to your Expo app 👋
+# Clean Base Project
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This repository contains a **clean Expo React Native setup**, prepared for future mobile app development. All unused dependencies, components, and configurations have been removed — leaving only the essential setup for Android and iOS platforms.
 
-## Get started
+---
 
-1. Install dependencies
+## ⚙️ Project Overview
 
-   ```bash
-   npm install
-   ```
+* **Framework:** [Expo SDK 54](https://docs.expo.dev/)
+* **Language:** JavaScript / TypeScript ready
+* **Platforms:** Android & iOS only
+* **Node Version:** `22.14.0`
+* **Architecture:** New Architecture enabled
+* **Status:** Clean base — no extra packages, components, or web support
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🧩 Key Features
 
-In the output, you'll find options to open the app in a
+* ✅ Clean and minimal Expo project structure
+* ✅ Removed unused and web-related dependencies
+* ✅ Mobile-only configuration (no web build)
+* ✅ Expo Router pre-configured
+* ✅ Ready for push notification integration using `expo-notifications`
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🚀 Getting Started
 
-## Get a fresh project
-
-When you're ready, run:
+### 1️⃣ Clone the repository
 
 ```bash
-npm run reset-project
+git clone https://github.com/<your-username>/expo-notification.git
+cd expo-notification
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 2️⃣ Install dependencies
 
-## Learn more
+```bash
+yarn install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+*or*
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npm install
+```
 
-## Join the community
+### 3️⃣ Start the development server
 
-Join our community of developers creating universal apps.
+```bash
+expo start
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
-# expo-notification
-# expo-clean-new-project
+You can also directly run the project on a device or emulator:
+
+```bash
+npx expo run:android
+# or
+npx expo run:ios
+```
+
+---
+
+## 🧰 Available Scripts
+
+| Command            | Description                       |
+| ------------------ | --------------------------------- |
+| `expo start`       | Start the Expo development server |
+| `expo run:android` | Build & run the app on Android    |
+| `expo run:ios`     | Build & run the app on iOS        |
+| `expo start -c`    | Start Expo and clear cache        |
+
+---
+
+## 🧩 Project Configuration
+
+| Config               | Description                      |
+| -------------------- | -------------------------------- |
+| **Platforms**        | Android & iOS only (web removed) |
+| **New Architecture** | Enabled                          |
+| **TypeScript**       | Supported                        |
+| **Expo Router**      | Pre-installed and configured     |
+
+---
+
+## 🧹 Notes
+
+* All web-related dependencies (`react-native-web`, `react-dom`, etc.) have been removed.
+* No components or screens are included — this is a clean base project ready for feature development.
+* Make sure you’re using **Node.js v22.14.0** or above.
+
+---
+
+## 🧑‍💻 Author
+
+**Neamul Kabir Sabbir**
+Frontend Developer 
+
