@@ -21,7 +21,6 @@ This repository contains a **clean Expo React Native setup**, prepared for futur
 * ✅ Removed unused and web-related dependencies
 * ✅ Mobile-only configuration (no web build)
 * ✅ Expo Router pre-configured
-* ✅ Ready for push notification integration using `expo-notifications`
 
 ---
 
@@ -30,8 +29,8 @@ This repository contains a **clean Expo React Native setup**, prepared for futur
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/expo-notification.git
-cd expo-notification
+https://github.com/neamulsabbir/expo-clean-new-project.git
+cd expo-clean-new-project
 ```
 
 ### 2️⃣ Install dependencies
